@@ -16628,6 +16628,10 @@ temporal.io:
     filename: temporal.io/workerresourcetemplate_v1alpha1.json
     kind: workerresourcetemplate
     name: workerresourcetemplate_v1alpha1
+  - apiVersion: temporal.io/v1alpha1
+    filename: temporal.io/clusterconnection_v1alpha1.json
+    kind: clusterconnection
+    name: clusterconnection_v1alpha1
 tests.testkube.io:
   - apiVersion: tests.testkube.io/v2
     filename: tests.testkube.io/script_v2.json
