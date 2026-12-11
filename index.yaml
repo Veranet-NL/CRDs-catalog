@@ -14517,6 +14517,22 @@ renovate-operator.mogenius.com:
     filename: renovate-operator.mogenius.com/renovatejob_v1alpha1.json
     kind: renovatejob
     name: renovatejob_v1alpha1
+  - apiVersion: renovate-operator.mogenius.com/v1alpha1
+    filename: renovate-operator.mogenius.com/renovateproject_v1alpha1.json
+    kind: renovateproject
+    name: renovateproject_v1alpha1
+  - apiVersion: renovate-operator.mogenius.com/v1alpha1
+    filename: renovate-operator.mogenius.com/clusterrenovatejobtemplate_v1alpha1.json
+    kind: ClusterRenovateJobTemplate
+    name: clusterrenovatejobtemplate_v1alpha1
+  - apiVersion: renovate-operator.mogenius.com/v1alpha1
+    filename: renovate-operator.mogenius.com/renovatejobtemplate_v1alpha1.json
+    kind: RenovateJobTemplate
+    name: renovatejobtemplate_v1alpha1
+  - apiVersion: renovate-operator.mogenius.com/v1alpha1
+    filename: renovate-operator.mogenius.com/githubappinstallationset_v1alpha1.json
+    kind: GitHubAppInstallationSet
+    name: githubappinstallationset_v1alpha1
 repo-manager.pulpproject.org:
   - apiVersion: repo-manager.pulpproject.org/v1
     filename: repo-manager.pulpproject.org/pulprestore_v1.json
@@ -16445,6 +16461,18 @@ stunner.l7mp.io:
     filename: stunner.l7mp.io/staticservice_v1alpha1.json
     kind: StaticService
     name: staticservice_v1alpha1
+  - apiVersion: stunner.l7mp.io/v1
+    filename: stunner.l7mp.io/tcproute_v1.json
+    kind: TCPRoute
+    name: tcproute_v1
+  - apiVersion: stunner.l7mp.io/v1alpha1
+    filename: stunner.l7mp.io/siptrunk_v1alpha1.json
+    kind: SIPTrunk
+    name: siptrunk_v1alpha1
+  - apiVersion: stunner.l7mp.io/v1
+    filename: stunner.l7mp.io/turnroute_v1.json
+    kind: TURNRoute
+    name: turnroute_v1
 subscription.azure.com:
   - apiVersion: subscription.azure.com/v1api20211001
     filename: subscription.azure.com/alias_v1api20211001.json
