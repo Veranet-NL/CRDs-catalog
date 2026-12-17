@@ -7294,6 +7294,11 @@ garage.rajsingh.info:
     filename: garage.rajsingh.info/garagenode_v1beta1.json
     kind: GarageNode
     name: garagenode_v1beta1
+gateway.elbproxy.aws:
+  - apiVersion: gateway.elbproxy.aws/v1alpha1
+    filename: gateway.elbproxy.aws/elbproxyconfiguration_v1alpha1.json
+    kind: ELBProxyConfiguration
+    name: elbproxyconfiguration_v1alpha1
 gateway.envoyproxy.io:
   - apiVersion: gateway.envoyproxy.io/v1alpha1
     filename: gateway.envoyproxy.io/envoyextensionpolicy_v1alpha1.json
