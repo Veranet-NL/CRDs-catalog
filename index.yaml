@@ -11323,6 +11323,14 @@ kubeflow.org:
     filename: kubeflow.org/mpijob_v2beta1.json
     kind: mpijob
     name: mpijob_v2beta1
+  - apiVersion: kubeflow.org/v1beta1
+    filename: kubeflow.org/workspacekind_v1beta1.json
+    kind: WorkspaceKind
+    name: workspacekind_v1beta1
+  - apiVersion: kubeflow.org/v1beta1
+    filename: kubeflow.org/workspace_v1beta1.json
+    kind: Workspace
+    name: workspace_v1beta1
 kubernetes.crossplane.io:
   - apiVersion: kubernetes.crossplane.io/v1alpha1
     filename: kubernetes.crossplane.io/providerconfig_v1alpha1.json
