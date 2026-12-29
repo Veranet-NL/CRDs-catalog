@@ -2103,6 +2103,15 @@ batch.cnrm.cloud.google.com:
     filename: batch.cnrm.cloud.google.com/cloudbatchresourceallowance_v1alpha1.json
     kind: CloudBatchResourceAllowance
     name: cloudbatchresourceallowance_v1alpha1
+batch.volcano.sh:
+  - apiVersion: batch.volcano.sh/v1alpha1
+    filename: batch.volcano.sh/cronjob_v1alpha1.json
+    kind: cronjob
+    name: cronjob_v1alpha1
+  - apiVersion: batch.volcano.sh/v1alpha1
+    filename: batch.volcano.sh/job_v1alpha1.json
+    kind: job
+    name: job_v1alpha1
 beat.k8s.elastic.co:
   - apiVersion: beat.k8s.elastic.co/v1beta1
     filename: beat.k8s.elastic.co/beat_v1beta1.json
@@ -2425,6 +2434,11 @@ bootstrap.cluster.x-k8s.io:
     filename: bootstrap.cluster.x-k8s.io/k0sworkerconfigtemplate_v1beta1.json
     kind: K0sWorkerConfigTemplate
     name: k0sworkerconfigtemplate_v1beta1
+bus.volcano.sh:
+  - apiVersion: bus.volcano.sh/v1alpha1
+    filename: bus.volcano.sh/command_v1alpha1.json
+    kind: Command
+    name: command_v1alpha1
 cache.azure.com:
   - apiVersion: cache.azure.com/v1api20230801
     filename: cache.azure.com/redisfirewallrule_v1api20230801.json
@@ -4249,6 +4263,11 @@ config.supervisor.pinniped.dev:
     filename: config.supervisor.pinniped.dev/oidcclient_v1alpha1.json
     kind: OIDCClient
     name: oidcclient_v1alpha1
+config.volcano.sh:
+  - apiVersion: config.volcano.sh/v1alpha1
+    filename: config.volcano.sh/colocationconfiguration_v1alpha1.json
+    kind: ColocationConfiguration
+    name: colocationconfiguration_v1alpha1
 configcontroller.cnrm.cloud.google.com:
   - apiVersion: configcontroller.cnrm.cloud.google.com/v1beta1
     filename: configcontroller.cnrm.cloud.google.com/configcontrollerinstance_v1beta1.json
@@ -7549,6 +7568,27 @@ essentialcontacts.cnrm.cloud.google.com:
     filename: essentialcontacts.cnrm.cloud.google.com/essentialcontactscontact_v1beta1.json
     kind: EssentialContactsContact
     name: essentialcontactscontact_v1beta1
+etcd-operator.cozystack.io:
+  - apiVersion: etcd-operator.cozystack.io/v1alpha2
+    filename: etcd-operator.cozystack.io/etcdsnapshot_v1alpha2.json
+    kind: EtcdSnapshot
+    name: etcdsnapshot_v1alpha2
+  - apiVersion: etcd-operator.cozystack.io/v1alpha2
+    filename: etcd-operator.cozystack.io/etcddefragpolicy_v1alpha2.json
+    kind: EtcdDefragPolicy
+    name: etcddefragpolicy_v1alpha2
+  - apiVersion: etcd-operator.cozystack.io/v1alpha2
+    filename: etcd-operator.cozystack.io/etcddefrag_v1alpha2.json
+    kind: EtcdDefrag
+    name: etcddefrag_v1alpha2
+  - apiVersion: etcd-operator.cozystack.io/v1alpha2
+    filename: etcd-operator.cozystack.io/etcdmember_v1alpha2.json
+    kind: EtcdMember
+    name: etcdmember_v1alpha2
+  - apiVersion: etcd-operator.cozystack.io/v1alpha2
+    filename: etcd-operator.cozystack.io/etcdcluster_v1alpha2.json
+    kind: EtcdCluster
+    name: etcdcluster_v1alpha2
 etcd.k0sproject.io:
   - apiVersion: etcd.k0sproject.io/v1beta1
     filename: etcd.k0sproject.io/etcdmember_v1beta1.json
@@ -13710,6 +13750,11 @@ nfd.k8s-sigs.io:
     filename: nfd.k8s-sigs.io/nodefeaturegroup_v1alpha1.json
     kind: NodeFeatureGroup
     name: nodefeaturegroup_v1alpha1
+nodeinfo.volcano.sh:
+  - apiVersion: nodeinfo.volcano.sh/v1alpha1
+    filename: nodeinfo.volcano.sh/numatopology_v1alpha1.json
+    kind: Numatopology
+    name: numatopology_v1alpha1
 notebooks.cnrm.cloud.google.com:
   - apiVersion: notebooks.cnrm.cloud.google.com/v1alpha1
     filename: notebooks.cnrm.cloud.google.com/notebooksenvironment_v1alpha1.json
@@ -13967,6 +14012,103 @@ opensearchservice.services.k8s.aws:
     filename: opensearchservice.services.k8s.aws/domain_v1alpha1.json
     kind: Domain
     name: domain_v1alpha1
+openstack.k-orc.cloud:
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/project_v1alpha1.json
+    kind: Project
+    name: project_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/subnet_v1alpha1.json
+    kind: Subnet
+    name: subnet_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/volume_v1alpha1.json
+    kind: Volume
+    name: volume_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/servergroup_v1alpha1.json
+    kind: ServerGroup
+    name: servergroup_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/trunk_v1alpha1.json
+    kind: Trunk
+    name: trunk_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/service_v1alpha1.json
+    kind: Service
+    name: service_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/floatingip_v1alpha1.json
+    kind: FloatingIP
+    name: floatingip_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/addressscope_v1alpha1.json
+    kind: AddressScope
+    name: addressscope_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/port_v1alpha1.json
+    kind: Port
+    name: port_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/endpoint_v1alpha1.json
+    kind: Endpoint
+    name: endpoint_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/network_v1alpha1.json
+    kind: Network
+    name: network_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/routerinterface_v1alpha1.json
+    kind: RouterInterface
+    name: routerinterface_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/server_v1alpha1.json
+    kind: Server
+    name: server_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/user_v1alpha1.json
+    kind: User
+    name: user_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/group_v1alpha1.json
+    kind: Group
+    name: group_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/applicationcredential_v1alpha1.json
+    kind: ApplicationCredential
+    name: applicationcredential_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/role_v1alpha1.json
+    kind: Role
+    name: role_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/image_v1alpha1.json
+    kind: Image
+    name: image_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/domain_v1alpha1.json
+    kind: Domain
+    name: domain_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/securitygroup_v1alpha1.json
+    kind: SecurityGroup
+    name: securitygroup_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/volumetype_v1alpha1.json
+    kind: VolumeType
+    name: volumetype_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/flavor_v1alpha1.json
+    kind: Flavor
+    name: flavor_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/router_v1alpha1.json
+    kind: Router
+    name: router_v1alpha1
+  - apiVersion: openstack.k-orc.cloud/v1alpha1
+    filename: openstack.k-orc.cloud/keypair_v1alpha1.json
+    kind: KeyPair
+    name: keypair_v1alpha1
 opentelemetry.io:
   - apiVersion: opentelemetry.io/v1alpha1
     filename: opentelemetry.io/opampbridge_v1alpha1.json
@@ -15567,6 +15709,15 @@ rabbitmq.com:
     filename: rabbitmq.com/operatorpolicy_v1beta1.json
     kind: OperatorPolicy
     name: operatorpolicy_v1beta1
+radapp.io:
+  - apiVersion: radapp.io/v1alpha3
+    filename: radapp.io/deploymenttemplate_v1alpha3.json
+    kind: DeploymentTemplate
+    name: deploymenttemplate_v1alpha3
+  - apiVersion: radapp.io/v1alpha3
+    filename: radapp.io/deploymentresource_v1alpha3.json
+    kind: DeploymentResource
+    name: deploymentresource_v1alpha3
 ram.services.k8s.aws:
   - apiVersion: ram.services.k8s.aws/v1alpha1
     filename: ram.services.k8s.aws/resourceshare_v1alpha1.json
@@ -16685,6 +16836,19 @@ sagemaker.services.k8s.aws:
     filename: sagemaker.services.k8s.aws/labelingjob_v1alpha1.json
     kind: LabelingJob
     name: labelingjob_v1alpha1
+scheduling.volcano.sh:
+  - apiVersion: scheduling.volcano.sh/v1beta1
+    filename: scheduling.volcano.sh/queue_v1beta1.json
+    kind: Queue
+    name: queue_v1beta1
+  - apiVersion: scheduling.volcano.sh/v1beta1
+    filename: scheduling.volcano.sh/podgroup_v1beta1.json
+    kind: PodGroup
+    name: podgroup_v1beta1
+  - apiVersion: scheduling.volcano.sh/v1beta1
+    filename: scheduling.volcano.sh/namespacequeue_v1beta1.json
+    kind: NamespaceQueue
+    name: namespacequeue_v1beta1
 scylla.scylladb.com:
   - apiVersion: scylla.scylladb.com/v1alpha1
     filename: scylla.scylladb.com/scyllaoperatorconfig_v1alpha1.json
@@ -17198,6 +17362,44 @@ sfn.services.k8s.aws:
     filename: sfn.services.k8s.aws/statemachine_v1alpha1.json
     kind: StateMachine
     name: statemachine_v1alpha1
+shard.volcano.sh:
+  - apiVersion: shard.volcano.sh/v1alpha1
+    filename: shard.volcano.sh/nodeshard_v1alpha1.json
+    kind: NodeShard
+    name: nodeshard_v1alpha1
+shipwright.io:
+  - apiVersion: shipwright.io/v1alpha1
+    filename: shipwright.io/buildstrategy_v1alpha1.json
+    kind: BuildStrategy
+    name: buildstrategy_v1alpha1
+  - apiVersion: shipwright.io/v1beta1
+    filename: shipwright.io/buildstrategy_v1beta1.json
+    kind: BuildStrategy
+    name: buildstrategy_v1beta1
+  - apiVersion: shipwright.io/v1alpha1
+    filename: shipwright.io/build_v1alpha1.json
+    kind: Build
+    name: build_v1alpha1
+  - apiVersion: shipwright.io/v1beta1
+    filename: shipwright.io/build_v1beta1.json
+    kind: Build
+    name: build_v1beta1
+  - apiVersion: shipwright.io/v1beta1
+    filename: shipwright.io/clusterbuildstrategy_v1beta1.json
+    kind: ClusterBuildStrategy
+    name: clusterbuildstrategy_v1beta1
+  - apiVersion: shipwright.io/v1alpha1
+    filename: shipwright.io/clusterbuildstrategy_v1alpha1.json
+    kind: ClusterBuildStrategy
+    name: clusterbuildstrategy_v1alpha1
+  - apiVersion: shipwright.io/v1beta1
+    filename: shipwright.io/buildrun_v1beta1.json
+    kind: BuildRun
+    name: buildrun_v1beta1
+  - apiVersion: shipwright.io/v1alpha1
+    filename: shipwright.io/buildrun_v1alpha1.json
+    kind: BuildRun
+    name: buildrun_v1alpha1
 signalrservice.azure.com:
   - apiVersion: signalrservice.azure.com/v1api20240301
     filename: signalrservice.azure.com/customcertificate_v1api20240301.json
@@ -18255,6 +18457,11 @@ tinkerbell.org:
     filename: tinkerbell.org/workflowruleset_v1alpha1.json
     kind: workflowruleset
     name: workflowruleset_v1alpha1
+topology.volcano.sh:
+  - apiVersion: topology.volcano.sh/v1alpha1
+    filename: topology.volcano.sh/hypernode_v1alpha1.json
+    kind: HyperNode
+    name: hypernode_v1alpha1
 tpu.cnrm.cloud.google.com:
   - apiVersion: tpu.cnrm.cloud.google.com/v1alpha1
     filename: tpu.cnrm.cloud.google.com/tpunode_v1alpha1.json
@@ -18489,6 +18696,15 @@ twingate.com:
     filename: twingate.com/twingategroup_v1beta.json
     kind: TwingateGroup
     name: twingategroup_v1beta
+ucp.dev:
+  - apiVersion: ucp.dev/v1alpha1
+    filename: ucp.dev/queuemessage_v1alpha1.json
+    kind: QueueMessage
+    name: queuemessage_v1alpha1
+  - apiVersion: ucp.dev/v1alpha1
+    filename: ucp.dev/resource_v1alpha1.json
+    kind: Resource
+    name: resource_v1alpha1
 uds.dev:
   - apiVersion: uds.dev/v1alpha1
     filename: uds.dev/exemption_v1alpha1.json
